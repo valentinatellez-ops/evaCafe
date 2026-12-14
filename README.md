@@ -23,6 +23,45 @@ evaCafe/
     └── Informe_Taller_correcion_APA7 (1).docx
 ```
 
+## Requisitos previos
+
+Para ejecutar el proyecto necesitas:
+
+* **Python 3.10 o superior** (con `pip` y `venv` incluidos)
+* **Git** (para clonar el repositorio)
+* **Dependencias de Python** (definidas en `requirements.txt`):
+  * `dash >= 2.14.0`
+  * `dash-bootstrap-components >= 1.5.0`
+  * `plotly >= 5.18.0`
+  * `pandas >= 2.0.0`
+  * `numpy >= 1.24.0`
+
+### Instalación de requisitos (si aún no los tienes)
+
+* **Windows (PowerShell):**
+  ```powershell
+  winget install Python.Python.3.13
+  winget install Git.Git
+  ```
+  *(También puedes descargarlos desde [python.org](https://www.python.org/downloads/) marcando **"Add Python to PATH"** y [git-scm.com](https://git-scm.com/downloads)).*
+
+* **Ubuntu / Debian:**
+  ```bash
+  sudo apt update && sudo apt install -y python3 python3-venv python3-pip git
+  ```
+
+* **macOS (con Homebrew):**
+  ```bash
+  brew install python git
+  ```
+
+Verifica la instalación ejecutando:
+
+```powershell
+python --version
+pip --version
+```
+
 ## Cómo levantar el dashboard
 
 ### 1. Clonar o ubicarse en el repositorio
