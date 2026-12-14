@@ -1,0 +1,32 @@
+{
+  "nacional": {
+    "registros_iniciales": 206068,
+    "registros_limpios": 205267,
+    "registros_descartados": 801,
+    "descartados_por_motivo": {
+      "Producción > 0 con Área Cosechada = 0": 736,
+      "Área Cosechada > Área Sembrada": 65
+    }
+  },
+  "cafe": {
+    "registros_iniciales": 7263,
+    "registros_limpios": 7262,
+    "registros_descartados": 1,
+    "registros_area_cosechada_pos": 7219,
+    "registros_rendimiento_orig_no_nulo": 7225,
+    "descartados_por_motivo": {
+      "Producción > 0 con Área Cosechada = 0": 1
+    },
+    "descartados_detalle": [
+      {
+        "DEPARTAMENTO": "NORTE DE SANTANDER",
+        "MUNICIPIO": "PAMPLONA",
+        "AÑO": 2009,
+        "Área Sembrada (ha)": 0.0,
+        "Área Cosechada (ha)": 0.0,
+        "Producción (t)": 1.0,
+        "MOTIVO_DESCARTADO": "Producción > 0 con Área Cosechada = 0"
+      }
+    ]
+  }
+}
